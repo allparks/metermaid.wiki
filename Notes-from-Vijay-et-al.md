@@ -13,11 +13,11 @@
    3. Parking geohash
    4. Distinct value Longitude
    5. Distinct value Latitude
-   6. localtion and hourly, avg park time
+   6. location and hourly, avg park time
 3. Violations (Columbus City Parking Violations and Ticket Status 2013-2018) + Parking meters
-   1.     inner join (meter id)
-   2.     Longitude / Latitude
-   3.     count (ticket_id)
+   1. inner join (meter id)
+   2. Longitude / Latitude
+   3. count (ticket_id)
 4. Points of interests
    1. POI Type (edited)
 Our tech stack so far for the deck =  Python , Bokeh, Panda, Flask (Webframework), Dockers (coming)
